@@ -31,7 +31,8 @@ This document does not define:
 
 - pre-funded, owner-initiated payouts to named recipients who are not members;
 - a "followers" policy, one that checks the *requester's own* published lists;
-- circles denominated in anything other than sats.
+- circles denominated in anything other than the milli-unit of an energy-backed Lightning coin (msats on
+  Bitcoin; for another coin, the milli-unit its implementation defines).
 
 ## Terminology
 
